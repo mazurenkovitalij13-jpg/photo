@@ -1,4 +1,4 @@
-# photo
+# photo #
                                                             Мій перший веб-сайт “Рhoto”
         <img src="cat.jpg" alt="Фото профілю" class="profile-image" width="200" height="300">
         <img src="Гаррі Поттер і філософський камінь.jpg" alt="Гаррі Поттер і філософський камінь" width="200" height="300">
